@@ -1,0 +1,43 @@
+{
+ "MHA": {
+  "n_kv_head": 8,
+  "params": 795904,
+  "val_loss_mean": 1.5623325109481812,
+  "val_loss_sd": 0.005964853800833225,
+  "delta_vs_mha": 0.0,
+  "delta_se": NaN,
+  "t": NaN
+ },
+ "GQA-4": {
+  "n_kv_head": 4,
+  "params": 730368,
+  "val_loss_mean": 1.5745816230773926,
+  "val_loss_sd": 0.00958670862019062,
+  "delta_vs_mha": 0.012249112129211426,
+  "delta_se": 0.008758178912103176,
+  "t": 1.3985912199491644,
+  "decode_speedup_at_max_context": 1.1048682499329603
+ },
+ "GQA-2": {
+  "n_kv_head": 2,
+  "params": 697600,
+  "val_loss_mean": 1.5801681280136108,
+  "val_loss_sd": 0.006415656767785549,
+  "delta_vs_mha": 0.017835617065429688,
+  "delta_se": 0.0054803830571472645,
+  "t": 3.2544471580630288,
+  "decode_speedup_at_max_context": 1.6676990541748027
+ },
+ "MQA": {
+  "n_kv_head": 1,
+  "params": 681216,
+  "val_loss_mean": 1.585049033164978,
+  "val_loss_sd": 0.002239974681288004,
+  "delta_vs_mha": 0.022716522216796875,
+  "delta_se": 0.003063508775085211,
+  "t": 7.415197371571106,
+  "decode_speedup_at_max_context": 2.339118714858008
+ },
+ "bandwidth_fit_GBps": 310.04747596194386,
+ "inference_cache_variant": "bucket128"
+}

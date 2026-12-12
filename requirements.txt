@@ -1,0 +1,5 @@
+# Tested with Python 3.11 and PyTorch 2.15 (Apple M4 Max, MPS). Any PyTorch >= 2.5 should work.
+torch>=2.5
+numpy
+matplotlib
+jupyterlab        # or just `ipykernel` if you run the notebooks inside VS Code / PyCharm
